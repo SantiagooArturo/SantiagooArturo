@@ -24,15 +24,6 @@
 
 `TypeScript` · `Turborepo` · `Next.js 16` · `React 19` · `Elysia + Eden` · `TanStack Query` · `PostgreSQL (Neon) + Drizzle` · `Better Auth` · `Upstash Redis` · `Cloudflare R2` · `Vercel AI SDK` · `Tailwind v4 + shadcn/ui` · `Vitest` · `Biome`
 
-### Featured
-
-| Project | What it is |
-|---|---|
-| [**shipkit** (saas-setup)](https://github.com/SantiagooArturo/saas-setup) | Opinionated Next 16 starter + CLI: Elysia API, Better Auth, Drizzle, Eden/TanStack Query. The base Arova is built on. |
-| [**scrapper_jobs_agent**](https://github.com/SantiagooArturo/scrapper_jobs_agent) | AI agent that scrapes internships with Playwright, scores them with GPT-4 via LangChain and stores the best in Firestore. |
-| [**votaciones-peru-2026**](https://github.com/SantiagooArturo/votaciones-peru-2026) | Peru 2026 elections site — [live](https://votaciones-peru-2026.vercel.app). |
-| [**safepath_flutter**](https://github.com/SantiagooArturo/safepath_flutter) | Flutter app for collaborative urban safety: incident heatmap, geofenced alerts, panic button. |
-
 ### Connect
 
 [![Website](https://img.shields.io/badge/myworkin.ai-4F46E5?style=for-the-badge&logo=googlechrome&logoColor=white)](https://www.myworkin.ai)
