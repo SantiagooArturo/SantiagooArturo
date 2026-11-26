@@ -18,7 +18,7 @@
 - 🧱 One Turborepo, many tenants: per-university branding, domains, databases and deploys, rolled out from our own tenant launcher
 - 🎓 I also train banking, telco and education teams on applied AI (Claude, Projects, Skills, agents)
 
-**[Arova](https://arova-tau.vercel.app)** — *build with AI, publish without the infrastructure.* Arova turns what someone builds with Claude, Codex or Gemini into a real, published app — database, backend, storage, login, domain and HTTPS included — without ever opening Vercel, Supabase or a server.
+**[Arova](https://arovas.io)** — *build with AI, publish without the infrastructure.* Arova turns what someone builds with Claude, Codex or Gemini into a real, published app — database, backend, storage, login, domain and HTTPS included — without ever opening Vercel, Supabase or a server.
 
 ### Stack I ship with
 
