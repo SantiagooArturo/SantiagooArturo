@@ -15,19 +15,20 @@
 **[MyWorkIn](https://www.myworkin.ai)** is the employability layer for Latin American universities: one multi-tenant platform where students practice interviews with AI, get their CV analyzed, take career courses and land internships — and where career offices see everything in one dashboard.
 
 - 🏛️ **30+ universities** running on the platform, **500k+ users**
-- 🤖 **Worky** — AI interview practice, CV analysis and job matching
-- 🧱 One codebase, many tenants: per-university branding, domains, data and deploys
+- 🧱 One Turborepo, many tenants: per-university branding, domains, databases and deploys, rolled out from our own tenant launcher
 - 🎓 I also train banking, telco and education teams on applied AI (Claude, Projects, Skills, agents)
+
+**[Arova](https://arova-tau.vercel.app)** — *build with AI, publish without the infrastructure.* Arova turns what someone builds with Claude, Codex or Gemini into a real, published app — database, backend, storage, login, domain and HTTPS included — without ever opening Vercel, Supabase or a server.
 
 ### Stack I ship with
 
-`TypeScript` · `Next.js 16` · `React 19` · `Elysia` · `Turborepo` · `Postgres / Drizzle` · `Firebase` · `Cloudflare R2` · `Vercel` · `Python` · `LangChain` · `Claude / OpenAI`
+`TypeScript` · `Turborepo` · `Next.js 16` · `React 19` · `Elysia + Eden` · `TanStack Query` · `PostgreSQL (Neon) + Drizzle` · `Better Auth` · `Upstash Redis` · `Cloudflare R2` · `Vercel AI SDK` · `Tailwind v4 + shadcn/ui` · `Vitest` · `Biome`
 
 ### Featured
 
 | Project | What it is |
 |---|---|
-| [**shipkit** (saas-setup)](https://github.com/SantiagooArturo/saas-setup) | Opinionated Next 16 starter + CLI: Elysia API, Better Auth, Drizzle, Eden/TanStack Query. The architecture MyWorkIn is moving to. |
+| [**shipkit** (saas-setup)](https://github.com/SantiagooArturo/saas-setup) | Opinionated Next 16 starter + CLI: Elysia API, Better Auth, Drizzle, Eden/TanStack Query. The base Arova is built on. |
 | [**scrapper_jobs_agent**](https://github.com/SantiagooArturo/scrapper_jobs_agent) | AI agent that scrapes internships with Playwright, scores them with GPT-4 via LangChain and stores the best in Firestore. |
 | [**votaciones-peru-2026**](https://github.com/SantiagooArturo/votaciones-peru-2026) | Peru 2026 elections site — [live](https://votaciones-peru-2026.vercel.app). |
 | [**safepath_flutter**](https://github.com/SantiagooArturo/safepath_flutter) | Flutter app for collaborative urban safety: incident heatmap, geofenced alerts, panic button. |
